@@ -131,6 +131,8 @@ While a profile is open on screen, the TV appears in the cast menu of other Jell
 
 ## Install
 
+Download `hearthflix-firetv-1.0.0.apk` from [Releases](https://github.com/samloft/hearthflix-firetv/releases).
+
 1. On the Fire TV, open Settings > My Fire TV > About and select the device name seven times. This reveals Developer Options. The address is under About > Network.
 2. In Settings > My Fire TV > Developer Options, turn on ADB debugging.
 3. On a computer on the same network:
