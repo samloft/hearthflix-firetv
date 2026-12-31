@@ -1,0 +1,46 @@
+# Gradle and Android build output
+.gradle/
+.gradle-home/
+.kotlin/
+build/
+.cxx/
+.externalNativeBuild/
+captures/
+local.properties
+
+# Signing keys, passwords and copied key folders
+*.jks
+*.keystore
+*.p12
+*.pkcs12
+*.idsig
+keystore.properties
+.streamflix-firetv/
+.hearthflix-firetv/
+
+# R8 mapping files. These stay beside a release APK, not in git.
+mapping.txt
+*-mapping.txt
+mapping.prt
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.ipr
+*.iws
+
+# OS and editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Packages, logs and crash dumps
+*.apk
+*.aab
+*.ap_
+*.log
+*.hprof
+
+.DS_Store
