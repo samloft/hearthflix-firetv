@@ -1,0 +1,33 @@
+Amazon Appstore listing copy for HearthFlix.
+Paste these into Store Listing Information. The fields are plain text only.
+
+Display title
+HearthFlix
+
+Short description
+Important: HearthFlix only works with a Jellyfin server that has the StreamFlix plugin installed. Without that, the app has nothing to connect to. It is a TV app for browsing and watching that library on Fire TV and Android TV.
+
+Long description
+Important: HearthFlix only works with a Jellyfin server that already has the StreamFlix plugin installed and running. The app does not include films or shows, and a plain Jellyfin server is not enough on its own.
+
+HearthFlix is a native TV app for that setup. It follows the StreamFlix TV interface, with remote control and playback on the device.
+
+This is a separate project. It is not StreamFlix, and it is not published by the StreamFlix authors.
+
+Sign in with a QR code, Quick Connect, or a Jellyfin username and password. Choose a household profile, then browse Home, Shows, Movies, New & Popular and My List. Search finds titles, episodes, people and genres.
+
+A title opens as a full-screen page. Play or resume from there, pick audio and subtitles, and continue to the next episode if you want that. The player supports pause, skip, speed, picture size, and picture-in-picture on devices that allow it.
+
+Kids profiles stay inside the titles they are allowed to see. Leaving a Kids profile needs an adult check.
+
+You need Fire OS 6 or Android 7.1 and later. The StreamFlix plugin needs its Custom Client API turned on, with the auth, profileSync, discovery and segments scopes enabled.
+
+Product feature bullets
+Needs Jellyfin with the StreamFlix plugin already installed
+Browse and search your StreamFlix library with the TV remote
+Resume films and episodes from Continue Watching
+Full-screen title pages with audio and subtitle choices
+Profiles, including Kids mode
+
+Keywords
+jellyfin, streamflix, fire tv, android tv, media server, movies, tv shows

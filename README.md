@@ -14,6 +14,24 @@ HearthFlix is a native Android TV and Fire TV app for a Jellyfin server running 
 
 This is a separate project. It is not StreamFlix, and it is not published by the StreamFlix authors.
 
+## Screenshots
+
+<p align="center">
+  <img src="docs/screenshots/home.png" alt="Home" width="800">
+</p>
+<p align="center">
+  <img src="docs/screenshots/movies.png" alt="Movies" width="800">
+</p>
+<p align="center">
+  <img src="docs/screenshots/new-and-popular.png" alt="New and Popular" width="800">
+</p>
+<p align="center">
+  <img src="docs/screenshots/details.png" alt="Title page" width="800">
+</p>
+<p align="center">
+  <img src="docs/screenshots/player-controls.png" alt="Player controls" width="800">
+</p>
+
 ## Features
 
 Version 1.0.0 covers server address, QR, Quick Connect and password sign-in, profiles and PINs, Kids mode, home, categories, library pages, My List, search, details, episodes, playlists, playback, picture-in-picture, trailers, profile settings and household features.
